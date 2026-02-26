@@ -26,9 +26,9 @@ The following Claude models are available through the proxy:
 
 | Model | Description |
 |-------|-------------|
-| `claude-sonnet-4-5` | Balanced performance and speed (default) |
-| `claude-opus-4-5` | Most capable, best for complex tasks |
-| `claude-haiku-4-5` | Fastest, best for simple tasks |
+| `claude-sonnet` | Balanced performance and speed (default) |
+| `claude-opus` | Most capable, best for complex tasks |
+| `claude-haiku` | Fastest, best for simple tasks |
 
 ---
 
@@ -43,7 +43,7 @@ Set these environment variables system-wide. This works for both CLI and VS Code
 3. Click "Environment Variables"
 4. Under "User variables", click "New" and add:
    - `ANTHROPIC_BASE_URL` = `http://<PROXY_HOST>:4000`
-   - `ANTHROPIC_API_KEY` = `<YOUR_API_KEY>`
+   - `ANTHROPIC_AUTH_TOKEN` = `<YOUR_API_KEY>`
 5. Click "OK" to save
 6. Restart any open terminals and VS Code (fully close and reopen)
 
@@ -54,7 +54,7 @@ Add to your shell profile (`~/.bashrc`, `~/.zshrc`, or `~/.profile`):
 ```bash
 # Claude Code Proxy Configuration
 export ANTHROPIC_BASE_URL="http://<PROXY_HOST>:4000"
-export ANTHROPIC_API_KEY="<YOUR_API_KEY>"
+export ANTHROPIC_AUTH_TOKEN="<YOUR_API_KEY>"
 ```
 
 Then reload your shell:
@@ -73,13 +73,13 @@ Restart VS Code if it was open.
 **Windows (PowerShell):**
 ```powershell
 echo $env:ANTHROPIC_BASE_URL
-echo $env:ANTHROPIC_API_KEY
+echo $env:ANTHROPIC_AUTH_TOKEN
 ```
 
 **Linux/macOS:**
 ```bash
 echo $ANTHROPIC_BASE_URL
-echo $ANTHROPIC_API_KEY
+echo $ANTHROPIC_AUTH_TOKEN
 ```
 
 ### Test CLI
